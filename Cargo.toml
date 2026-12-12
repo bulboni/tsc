@@ -1,0 +1,10 @@
+[package]
+name = "tailscale-agent"
+version = "1.0.0"
+edition = "2021"
+description = "Background agent that logs this machine into a Tailscale network and keeps the connection alive"
+license = "MIT"
+
+[profile.release]
+opt-level = 3
+strip = true
